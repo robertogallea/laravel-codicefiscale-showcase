@@ -12,9 +12,13 @@ it('links the header to the same path on the Rust twin', function (string $path)
         ->assertSee('href="https://rust.example.test'.($path === '/' ? '/' : $path).'"', false);
 })->with([
     'home' => '/',
-    'explore page' => '/explore/omocodia',
-    'nested explore path' => '/explore/birth-date-resolver',
+    'omocodia' => '/explore/omocodia',
+    'repositories' => '/explore/repositories',
+    'birth date resolver' => '/explore/birth-date-resolver',
+    'birthplace history' => '/explore/birthplace-history',
+    'validation rule' => '/explore/validation-rule',
     'people index' => '/people',
+    'people create' => '/people/create',
 ]);
 
 it('links a person page to the same path on the Rust twin', function () {
@@ -39,7 +43,7 @@ it('hides the link when no Rust twin URL is configured', function (?string $valu
 
     $this->get('/')
         ->assertOk()
-        ->assertDontSee('Rust version')
+        ->assertDontSee(__('messages.nav.rust_version'))
         ->assertDontSee('rust.example.test');
 })->with([null, '']);
 

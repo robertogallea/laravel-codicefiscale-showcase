@@ -24,3 +24,5 @@ services:
         value: sync
       - key: LOG_CHANNEL
         value: stderr
+      - key: RUST_TWIN_URL
+        value: https://laravel-codicefiscale-rs-showcase.onrender.com

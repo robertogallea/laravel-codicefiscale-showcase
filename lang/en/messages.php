@@ -63,6 +63,7 @@ return [
     'nav' => [
         'label' => 'Feature navigation',
         'back_to_hero' => 'Back to the card',
+        'rust_version' => 'Rust version',
         'prev' => 'Previous',
         'next' => 'Next',
         'quadro' => 'Quadro :code',

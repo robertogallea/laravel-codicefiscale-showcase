@@ -63,6 +63,7 @@ return [
     'nav' => [
         'label' => 'Navigazione tra le funzionalità',
         'back_to_hero' => 'Torna alla tessera',
+        'rust_version' => 'Versione Rust',
         'prev' => 'Precedente',
         'next' => 'Successivo',
         'quadro' => 'Quadro :code',

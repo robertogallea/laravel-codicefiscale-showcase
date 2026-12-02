@@ -99,6 +99,19 @@ return [
 
     /*
     |--------------------------------------------------------------------------
+    | Rust Twin URL
+    |--------------------------------------------------------------------------
+    |
+    | Base URL of "Codice Fiscale Studio · Rust", the Rust twin of this app,
+    | which serves the same pages on the same paths. The header links to the
+    | current path on it. Leave it unset to hide the link.
+    |
+    */
+
+    'rust_twin_url' => env('RUST_TWIN_URL'),
+
+    /*
+    |--------------------------------------------------------------------------
     | Encryption Key
     |--------------------------------------------------------------------------
     |

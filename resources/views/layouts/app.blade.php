@@ -23,6 +23,13 @@
             </a>
 
             <div class="flex items-center gap-4">
+                @if (filled(config('app.rust_twin_url')))
+                    <a
+                        href="{{ rtrim(config('app.rust_twin_url'), '/') . request()->getPathInfo() }}"
+                        class="text-sm text-salvia dark:text-salvia-bright"
+                    >{{ __('messages.nav.rust_version') }}</a>
+                @endif
+
                 <nav class="flex items-center gap-2 text-sm">
                     <a
                         href="{{ route('locale.switch', 'en') }}"
